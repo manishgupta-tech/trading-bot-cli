@@ -1,0 +1,4 @@
+2026-05-01 12:22:26,301 - ERROR - FAILED: APIError(code=-2014): API-key format invalid.
+2026-05-01 12:22:33,426 - ERROR - FAILED: APIError(code=-2014): API-key format invalid.
+2026-05-01 12:25:11,261 - INFO - SUCCESS: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'orderId': 228345, 'executedQty': 0.001, 'avgPrice': 'market_price'}
+2026-05-01 12:25:26,199 - INFO - SUCCESS: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'FILLED', 'orderId': 466821, 'executedQty': 0.001, 'avgPrice': 60000.0}
